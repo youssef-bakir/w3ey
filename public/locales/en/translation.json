@@ -1,0 +1,472 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "instructors": "Instructors",
+    "courses": "Courses",
+    "all-courses": "All Courses",
+    "my-courses": "My Courses",
+    "blogs": "Blogs",
+    "contact": "Contact Us",
+    "lang": "Arabic",
+    "register": "Register Now",
+    "signout": "Sign out"
+  },
+  "home": {
+    "hero": {
+      "satisfaction": "100% Satisfaction Guarantee",
+      "title": {
+        "part1": "Learn Programming ",
+        "highlight": "Skills",
+        "part2": "From Industry Experts"
+      },
+      "description": "W3ey is your gateway to high-quality programming education. Our courses are designed to take you from beginner to job-ready with hands-on projects, structured learning paths, and real-world tech skills that companies look for.",
+      "button": {
+        "explore": "Explore Courses"
+      },
+      "call": {
+        "question": "Need Help?",
+        "phone": "+201000000000"
+      },
+      "box1": {
+        "title": "Enrolled Learners",
+        "value": "+200"
+      },
+      "box2": {
+        "title": "Teaching Since",
+        "value": "2020"
+      }
+    },
+    "about": {
+      "badge": "Get To Know W3ey",
+      "title": {
+        "part1": "W3ey Tech ",
+        "highlight": "Academy",
+        "part2": "For Modern Skills"
+      },
+      "p1": "Welcome to W3ey — a platform dedicated to teaching programming, AI, software engineering, and today’s most in-demand tech skills.",
+      "p2": "Whether you're starting from zero or leveling up your career, W3ey provides structured learning paths, expert instructors, and practical training focused on real-world applications.",
+      "p3": "Our mission is to transform beginners into skilled developers through clear guidance, hands-on projects, and continuous support.",
+      "icons": {
+        "expYears": {
+          "p1": "10+ Yrs",
+          "p2": "Industry Experience"
+        },
+        "programs": {
+          "p1": "20+",
+          "p2": "Tech Tracks"
+        },
+        "students": {
+          "p1": "200",
+          "p2": "Active Learners"
+        },
+        "curriculum": {
+          "p1": "Updated",
+          "p2": "Curriculum"
+        },
+        "support": {
+          "p1": "24/7",
+          "p2": "Support"
+        }
+      },
+      "button": "Discover More"
+    },
+    "featured": {
+      "badge": "Popular On W3ey",
+      "title": {
+        "part1": "Our",
+        "highlight": "Featured",
+        "part2": "Courses"
+      },
+      "card": {
+        "duration": "0h 0m",
+        "students": "0 Students",
+        "title": "Course Title",
+        "reviews": "(0)"
+      },
+      "button": "All Courses"
+    },
+    "w3ey": {
+      "badge": "Skill-Focused Learning",
+      "title": {
+        "part1": "Why Learn At",
+        "part2": "W",
+        "highlight": "3",
+        "part3": "ey?"
+      },
+      "description": {
+        "p1": "W3ey offers modern tech education built around practical skills that help you grow and stand out in the tech market.",
+        "p2": "From web development to data science, AI, and problem-solving, we design learning experiences that empower you to build real projects.",
+        "p3": "Our focus on hands-on learning, mentorship, and career-driven content prepares you for real opportunities in the global tech industry."
+      },
+      "cards": {
+        "science": "Coding Challenges",
+        "debate": "Q&A Live Sessions",
+        "movies": "Tech Explained Videos",
+        "drawing": "UI/UX Workshops",
+        "fundays": "Hackathons"
+      }
+    },
+    "carousel": {
+      "items": [
+        {
+          "text": "I started with zero knowledge, but W3ey courses helped me understand coding step by step. Now I can build full websites confidently!",
+          "name": "Ali",
+          "meta": "Beginner Developer"
+        },
+        {
+          "text": "Learning at W3ey is exciting — the instructors explain concepts clearly, and the projects helped me improve fast.",
+          "name": "Sara",
+          "meta": "Frontend Student"
+        },
+        {
+          "text": "W3ey changed how I see programming — it made learning practical and enjoyable.",
+          "name": "Omar",
+          "meta": "AI Track Student"
+        }
+      ]
+    },
+    "instructors": {
+      "badge": "Our Experts Matter",
+      "title": {
+        "part1": "Top",
+        "highlight": "Tech",
+        "part2": "Instructors"
+      },
+      "description": "At W3ey, our instructors are experienced developers and industry professionals who teach with clarity, passion, and real-world insights to guide you throughout your learning journey.",
+      "button": "All Instructors",
+      "cards": [
+        {
+          "role": "Senior Software Engineer",
+          "name": "Aya Habashy"
+        },
+        {
+          "role": "English Technical Content Lead",
+          "name": "Nahla Fotouh El Ashry"
+        },
+        {
+          "role": "Math & Algorithms Specialist",
+          "name": "Mona Abdelazeez"
+        },
+        {
+          "role": "Science & AI Coordinator",
+          "name": "Asmaa Saad"
+        }
+      ],
+      "jobs": {
+        "title": {
+          "part1": "Join us &",
+          "highlight": "Share",
+          "part2": "Your Expertise"
+        },
+        "description": "We're always looking for skilled developers, engineers, and educators passionate about teaching and shaping the next generation of tech talent.",
+        "button": "Become an Instructor"
+      }
+    },
+    "blog": {
+      "badge": "Stay Updated",
+      "title": {
+        "part1": "Latest",
+        "highlight": "Articles",
+        "part2": " & Insights"
+      },
+      "description": "Explore the latest tutorials, industry insights, and development tips from W3ey. Learn, grow, and stay ahead in the tech world.",
+      "posts": [
+        {
+          "tag": "Tech",
+          "title": "How W3ey's Practical Training Helps You Build Real Projects",
+          "date": "May 25, 2025"
+        },
+        {
+          "tag": "Career",
+          "title": "Is Online Tech Education the Best Step for Your Future?",
+          "date": "June 22, 2023"
+        },
+        {
+          "tag": "Programming",
+          "title": "Why W3ey Is One of the Best Platforms to Learn Development?",
+          "date": "June 22, 2023"
+        }
+      ]
+    },
+    "mail": {
+      "title": "Join Our Newsletter",
+      "input": {
+        "placeholder": "Enter your email*"
+      },
+      "button": "SUBSCRIBE NOW"
+    }
+  },
+  "footer": {
+    "description": "Learn Without Limits. Code Your Future.",
+    "location": "Cairo",
+    "phone": "+201011111111",
+    "quickLinks": {
+      "title": "Quick Links",
+      "home": "Home",
+      "about": "About Us",
+      "courses": "Courses",
+      "instructors": "Instructors",
+      "blogs": "Blogs",
+      "contact": "Contact Us"
+    },
+    "policy": {
+      "title": "Policy",
+      "question": "FAQ"
+    },
+    "hours": {
+      "title": "Working Hours",
+      "days": "Sat - Thu",
+      "time": "7:00 AM - 3:00 PM"
+    }
+  },
+  "instructor": {
+    "banner": {
+      "title": "Instructors"
+    },
+    "coverTag": "Tech Experts",
+    "title": {
+      "p1": "Top",
+      "p2": "Tech",
+      "p3": "Instructors"
+    },
+    "description": "Our instructors are selected based on technical expertise, teaching skills, and mentoring ability. All instructors are:",
+    "points": {
+      "onlineExperience": "Experienced in online tech teaching",
+      "eduPsyTraining": "Skilled in simplifying complex concepts",
+      "teachingStyles": "Masters of project-based teaching",
+      "personalFollowup": "Committed to guiding every student"
+    },
+    "searchPlaceholder": "Search by name or specialization...",
+    "sort": {
+      "default": "Default Order",
+      "high": "Highest Rated",
+      "low": "Lowest Rated"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "courses": {
+    "search_placeholder": "Search for courses..."
+    ,
+    "banner": {
+      "title": "Courses"
+    },
+    "courses_badge": "Courses",
+    "courses_heading": {
+      "part1": "Top",
+      "highlight": "Rated",
+      "part2": "Tech Courses"
+    },
+    "duration": "Duration",
+    "students": "Students",
+    "pagination_previous": "Previous",
+    "pagination_next": "Next",
+    "tracks": "Tracks",
+    "track_ai_title": "Artificial Intelligence (AI)",
+    "track_ai_desc": "Learn how machines think and solve problems. Master AI concepts, neural networks, and real-world applications.",
+    "track_ml_title": "Machine Learning",
+    "track_ml_desc": "Build ML models that learn from data using Python, algorithms, and real datasets.",
+    "track_web_title": "Web Development",
+    "track_web_desc": "Become a full-stack developer by mastering front-end, back-end, and modern frameworks.",
+    "track_se_title": "Software Engineering",
+    "track_se_desc": "Learn how to design, build, test, and maintain high-quality software systems.",
+    "track_cloud_title": "Cloud Computing",
+    "track_cloud_desc": "Master cloud platforms and learn how modern applications run at massive scale.",
+    "track_embedded_title": "Embedded Systems",
+    "track_embedded_desc": "Explore microcontrollers, IoT, and hardware programming."
+  },
+  "coursePage": {
+    "access_premium": "Access this premium course",
+    "access_free": "Free access to this course",
+    "to_world": "Available worldwide",
+    "users": "Users",
+    "total_registered": "{{count}} total registered",
+    "btn": "Add to cart",
+    "course_information": "Course information",
+    "ratings_reviews": "Ratings & Reviews",
+    "advertisements": "Advertisements",
+    "no_reviews": "No reviews yet",
+    "no_ads": "No advertisements yet",
+    "top_course": "Top Course",
+    "more_courses_by": "More courses by",
+    "view_all_courses": "View all courses",
+    "students": "students",
+    "duration_default": "0 h 0 m",
+    "course_default_tag": "course"
+  },
+  "banner": {
+    "w3ey": "W3ey Tech Academy"
+  },
+  "blog": {
+    "our_blog": "Our Blog",
+    "insights_from": "Insights from",
+    "experts": "Experts",
+    "intro_paragraph": "Welcome to the W3ey Tech Blog — where we simplify programming, analyze tech trends, and deliver practical knowledge for developers at all levels. Every article is created to support your learning journey with clarity and depth.",
+    "point_1": "• Written by experienced developers and tech professionals",
+    "point_2": "• Based on real-world challenges, industry trends, and practical solutions",
+    "point_3": "• Simplifies complex concepts with examples and visual explanations",
+    "point_4": "• Helps you grow technically, professionally, and creatively",
+    "read_more": "Read More",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "algorithms": "Algorithms",
+      "career": "Career"
+    },
+    "articles": {
+      "1_title": "Mastering React Hooks",
+      "1_excerpt": "Master the most important React Hooks and build dynamic interfaces with ease.",
+      "2_title": "Node.js Best Practices",
+      "2_excerpt": "Build secure, scalable backends with essential Node.js guidelines.",
+      "3_title": "Sorting Algorithms Explained",
+      "3_excerpt": "A simple breakdown of sorting algorithms with real-world use cases.",
+      "4_title": "Landing Your First Dev Job",
+      "4_excerpt": "Steps to start your tech career with confidence.",
+      "5_title": "CSS Grid Mastery",
+      "5_excerpt": "Design responsive layouts using CSS Grid like a pro.",
+      "6_title": "Database Optimization",
+      "6_excerpt": "Boost performance with advanced database optimization techniques.",
+      "7_title": "Graph Theory Basics",
+      "7_excerpt": "Learn the fundamentals of graph theory for smarter problem-solving.",
+      "8_title": "Freelancing as a Developer",
+      "8_excerpt": "Tips to start and grow your freelance development career.",
+      "9_title": "JavaScript ES6 Features",
+      "9_excerpt": "Write cleaner, faster, modern JavaScript code.",
+      "read_more": "Read More"
+    }
+  },
+  "about-page": {
+    "banner": {
+      "aboutUs": "About Us"
+    },
+    "about-us": {
+      "sectionTitle": "Who We Are",
+      "heading": {
+        "part1": "W3ey Tech",
+        "part2": "For",
+        "part3": "Programming & Tech Skills",
+        "highlight": "Academy"
+      },
+      "paragraph1": "W3ey is a modern online academy focused on teaching the most in-demand tech skills — including Web Development, AI, Machine Learning, Cybersecurity, Software Engineering, and more. We combine structured learning with hands-on training to prepare students for real tech careers.",
+      "paragraph2": "At W3ey, we believe that everyone can learn programming with the right guidance. That’s why our instructors simplify complex ideas, provide real-time support, and help learners build practical projects that prove their abilities in the job market."
+    },
+    "vision": {
+      "card-body": {
+        "title1": "Our Vision",
+        "title2": "Our Mission",
+        "title3": "Our Approach",
+        "p1": "To become one of the leading online tech academies in the Middle East — empowering learners worldwide with modern, accessible, and career-focused programming education.",
+        "p2": "To deliver high-quality learning experiences through expert instructors, hands-on projects, and updated curriculums that follow global tech standards.",
+        "p3": "We believe real learning happens through practice — building, testing, failing, and improving. At W3ey, we teach with clarity, passion, and a strong focus on real-world results."
+      }
+    },
+    "about-academic": {
+      "heading": {
+        "part1": "Learning",
+        "part2": "System"
+      },
+      "p": {
+        "p1": "Our learning system is structured to take you from beginner to job-ready through:",
+        "p2": ""
+      },
+      "titles": {
+        "title1": "Live coding classes",
+        "title2": "Highly skilled instructors",
+        "title3": "Step-by-step project-based learning",
+        "title4": "Mentorship and feedback after sessions",
+        "title5": "Weekly practice challenges"
+      }
+    },
+    "hero-section": {
+      "p": "ARE YOU READY TO START?",
+      "heading": {
+        "part1": "Join W3ey and take advantage of exclusive offers all year.",
+        "part2": "Start your tech journey with confidence and skill."
+      }
+    },
+    "about-instructor": {
+    "heading": {
+      "part1": "The Minds Behind",
+      "part2": "W3ey",
+      "part3": " Platform ",
+      "part4": "Developers"
+    },
+    "paragraph": {
+      "p1": "The W3ey platform is built by a dedicated team of developers and digital creators who specialize in modern web technologies.",
+      "p2": "Our development team combines technical expertise, UI/UX craftsmanship, and innovative problem-solving to deliver a seamless and powerful learning experience."
+    }
+  },
+    "about-platform": {
+      "heading": "W3ey Platform",
+      "paragraph": {
+        "p1": "The W3ey platform is designed to provide a smooth and powerful learning experience for students at all levels.",
+        "p2": "It includes tools that support learning, practice, and communication."
+      },
+      "titles": {
+        "title1": "Recorded tutorials explaining how to use the platform and submit assignments.",
+        "title2": "Separate dashboards for students and instructors.",
+        "title3": "Auto-graded quizzes and coding challenges.",
+        "title4": "Monthly check-ins with instructors to track your progress.",
+        "title5": "Weekly performance and skill reports."
+      }
+    },
+    "about-Communication": {
+      "heading": "Communication",
+      "paragraph": "We understand that consistent communication helps learners progress faster. That’s why we offer:",
+      "list": {
+        "item1": "Real-time progress tracking on the platform.",
+        "item2": "Multiple communication channels with fast response times.",
+        "item3": "Regular feedback sessions with instructors."
+      }
+    }
+  },
+  "contact-page": {
+    "banner": "Contact",
+    "title": "Technical Support",
+    "paragraph": "We provide 24/7 support to ensure your learning experience remains smooth, stable, and productive. This includes:",
+    "list": {
+      "item1": "A dedicated technical support team for resolving any platform issues.",
+      "item2": "A direct WhatsApp support line for quick responses."
+    },
+    "contact": {
+      "heading": "Keep In Touch With Us",
+      "paragraph": "We're always here to help — whether you're a student, a developer looking to join our team, or a partner. Reach out anytime.",
+      "list": {
+        "item1": {
+          "part1": "68 Holakt Street",
+          "part2": "Alexandria"
+        },
+        "item2": {
+          "part1": "+123 555 69090",
+          "part2": "+123 555 69099"
+        },
+        "item3": {
+          "part1": "info@w3eyacademy.com",
+          "part2": "support@w3eyacademy.com"
+        }
+      }
+    },
+    "contact-form": {
+      "heading": "Get in Touch",
+      "button": "SEND MESSAGE",
+      "form": {
+        "contact-placeholder": "Your Message*",
+        "phone-placeholder": "Phone*",
+        "name-placeholder": "Your Name*",
+        "email-placeholder": "Your Email*",
+        "subject-placeholder": "Subject*"
+      }
+    }
+  },
+  "my-courses-banner": {
+    "heading": "My Courses",
+    "paragraph": "Start learning your purchased courses anytime."
+  },
+  "my-courses-hero": {
+    "heading": "Keep Going",
+    "paragraph": "Continue your journey and keep building your skills."
+  }
+}
